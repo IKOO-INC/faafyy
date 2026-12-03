@@ -1,0 +1,311 @@
+{
+  "source_url": "https://prathamfolio.com/",
+  "drive_folder": "https://drive.google.com/drive/folders/1num377CmAdoslPOLNZei7WvXAOwU-SWZ",
+  "generated_at": "2026-12-03",
+  "complete": false,
+  "total": 20,
+  "coverage": "Parsial: CSS tersimpan dan sebagian URL teramati. Bukan inventaris seluruh situs.",
+  "assets": [
+    {
+      "id": "asset-0001",
+      "type": "fonts",
+      "original_url": "https://fonts.gstatic.com/s/materialicons/v140/flUhRq6tzZclQEJ-Vdg-IuiaDsNcIhQ8tQ.woff2",
+      "found_in": [
+        "css/nayla-style.partial.css"
+      ],
+      "context": "CSS url(...)",
+      "selector_hint": "",
+      "mime": "font/woff2",
+      "size_bytes": null,
+      "drive_url": null,
+      "status": "belum-diunduh",
+      "error": "Belum dicoba: pengunduhan biner langsung dari domain sumber terhalang kebijakan jaringan lingkungan."
+    },
+    {
+      "id": "asset-0002",
+      "type": "fonts",
+      "original_url": "https://prathamfolio.com/wp-content/plugins/elementor/assets/lib/eicons/fonts/eicons.eot?5.57.0",
+      "found_in": [
+        "css/style.css"
+      ],
+      "context": "CSS url(...)",
+      "selector_hint": "",
+      "mime": "application/vnd.ms-fontobject",
+      "size_bytes": null,
+      "drive_url": null,
+      "status": "belum-diunduh",
+      "error": "Belum dicoba: pengunduhan biner langsung dari domain sumber terhalang kebijakan jaringan lingkungan."
+    },
+    {
+      "id": "asset-0003",
+      "type": "fonts",
+      "original_url": "https://prathamfolio.com/wp-content/plugins/elementor/assets/lib/eicons/fonts/eicons.eot?5.57.0#iefix",
+      "found_in": [
+        "css/style.css"
+      ],
+      "context": "CSS url(...)",
+      "selector_hint": "",
+      "mime": "application/vnd.ms-fontobject",
+      "size_bytes": null,
+      "drive_url": null,
+      "status": "belum-diunduh",
+      "error": "Belum dicoba: pengunduhan biner langsung dari domain sumber terhalang kebijakan jaringan lingkungan."
+    },
+    {
+      "id": "asset-0004",
+      "type": "fonts",
+      "original_url": "https://prathamfolio.com/wp-content/plugins/elementor/assets/lib/eicons/fonts/eicons.woff2?5.57.0",
+      "found_in": [
+        "css/style.css"
+      ],
+      "context": "CSS url(...)",
+      "selector_hint": "",
+      "mime": "font/woff2",
+      "size_bytes": null,
+      "drive_url": null,
+      "status": "belum-diunduh",
+      "error": "Belum dicoba: pengunduhan biner langsung dari domain sumber terhalang kebijakan jaringan lingkungan."
+    },
+    {
+      "id": "asset-0005",
+      "type": "fonts",
+      "original_url": "https://prathamfolio.com/wp-content/plugins/elementor/assets/lib/eicons/fonts/eicons.woff?5.57.0",
+      "found_in": [
+        "css/style.css"
+      ],
+      "context": "CSS url(...)",
+      "selector_hint": "",
+      "mime": "font/woff",
+      "size_bytes": null,
+      "drive_url": null,
+      "status": "belum-diunduh",
+      "error": "Belum dicoba: pengunduhan biner langsung dari domain sumber terhalang kebijakan jaringan lingkungan."
+    },
+    {
+      "id": "asset-0006",
+      "type": "fonts",
+      "original_url": "https://prathamfolio.com/wp-content/plugins/elementor/assets/lib/eicons/fonts/eicons.ttf?5.57.0",
+      "found_in": [
+        "css/style.css"
+      ],
+      "context": "CSS url(...)",
+      "selector_hint": "",
+      "mime": "font/ttf",
+      "size_bytes": null,
+      "drive_url": null,
+      "status": "belum-diunduh",
+      "error": "Belum dicoba: pengunduhan biner langsung dari domain sumber terhalang kebijakan jaringan lingkungan."
+    },
+    {
+      "id": "asset-0007",
+      "type": "svg",
+      "original_url": "https://prathamfolio.com/wp-content/plugins/elementor/assets/lib/eicons/fonts/eicons.svg?5.57.0#eicon",
+      "found_in": [
+        "css/style.css"
+      ],
+      "context": "CSS url(...)",
+      "selector_hint": "",
+      "mime": "image/svg+xml",
+      "size_bytes": null,
+      "drive_url": null,
+      "status": "gagal-unduh",
+      "error": "Pembaca web mengembalikan HTTP 500 untuk eicons.svg."
+    },
+    {
+      "id": "asset-0008",
+      "type": "fonts",
+      "original_url": "data:application/font-woff;charset=utf-8;base64, d09GRgABAAAAAAZgABAAAAAADAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABGRlRNAAAGRAAAABoAAAAci6qHkUdERUYAAAWgAAAAIwAAACQAYABXR1BPUwAABhQAAAAuAAAANuAY7+xHU1VCAAAFxAAAAFAAAABm2fPczU9TLzIAAAHcAAAASgAAAGBP9V5RY21hcAAAAkQAAACIAAABYt6F0cBjdnQgAAACzAAAAAQAAAAEABEBRGdhc3AAAAWYAAAACAAAAAj//wADZ2x5ZgAAAywAAADMAAAD2MHtryVoZWFkAAABbAAAADAAAAA2E2+eoWhoZWEAAAGcAAAAHwAAACQC9gDzaG10eAAAAigAAAAZAAAArgJkABFsb2NhAAAC0AAAAFoAAABaFQAUGG1heHAAAAG8AAAAHwAAACAAcABAbmFtZQAAA/gAAAE5AAACXvFdBwlwb3N0AAAFNAAAAGIAAACE5s74hXjaY2BkYGAAYpf5Hu/j+W2+MnAzMYDAzaX6QjD6/4//Bxj5GA8AuRwMYGkAPywL13jaY2BkYGA88P8Agx4j+/8fQDYfA1AEBWgDAIB2BOoAeNpjYGRgYNBh4GdgYgABEMnIABJzYNADCQAACWgAsQB42mNgYfzCOIGBlYGB0YcxjYGBwR1Kf2WQZGhhYGBiYGVmgAFGBiQQkOaawtDAoMBQxXjg/wEGPcYDDA4wNUA2CCgwsAAAO4EL6gAAeNpj2M0gyAACqxgGNWBkZ2D4/wMA+xkDdgAAAHjaY2BgYGaAYBkGRgYQiAHyGMF8FgYHIM3DwMHABGQrMOgyWDLEM1T9/w8UBfEMgLzE////P/5//f/V/xv+r4eaAAeMbAxwIUYmIMHEgKYAYjUcsDAwsLKxc3BycfPw8jEQA/gZBASFhEVExcQlJKWkZWTl5BUUlZRVVNXUNTQZBgMAAMR+E+gAEQFEAAAAKgAqACoANAA+AEgAUgBcAGYAcAB6AIQAjgCYAKIArAC2AMAAygDUAN4A6ADyAPwBBgEQARoBJAEuATgBQgFMAVYBYAFqAXQBfgGIAZIBnAGmAbIBzgHsAAB42u2NMQ6CUAyGW568x9AneYYgm4MJbhKFaExIOAVX8ApewSt4Bic4AfeAid3VOBixDxfPYEza5O+Xfi04YADggiUIULCuEJK8VhO4bSvpdnktHI5QCYtdi2sl8ZnXaHlqUrNKzdKcT8cjlq+rwZSvIVczNiezsfnP/uznmfPFBNODM2K7MTQ45YEAZqGP81AmGGcF3iPqOop0r1SPTaTbVkfUe4HXj97wYE+yNwWYxwWu4v1ugWHgo3S1XdZEVqWM7ET0cfnLGxWfkgR42o2PvWrDMBSFj/IHLaF0zKjRgdiVMwScNRAoWUoH78Y2icB/yIY09An6AH2Bdu/UB+yxopYshQiEvnvu0dURgDt8QeC8PDw7Fpji3fEA4z/PEJ6YOB5hKh4dj3EvXhxPqH/SKUY3rJ7srZ4FZnh1PMAtPhwP6fl2PMJMPDgeQ4rY8YT6Gzao0eAEA409DuggmTnFnOcSCiEiLMgxCiTI6Cq5DZUd3Qmp10vO0LaLTd2cjN4fOumlc7lUYbSQcZFkutRG7g6JKZKy0RmdLY680CDnEJ+UMkpFFe1RN7nxdVpXrC4aTtnaurOnYercZg2YVmLN/d/gczfEimrE/fs/bOuq29Zmn8tloORaXgZgGa78yO9/cnXm2BpaGvq25Dv9S4E9+5SIc9PqupJKhYFSSl47+Qcr1mYNAAAAeNptw0cKwkAAAMDZJA8Q7OUJvkLsPfZ6zFVERPy8qHh2YER+3i/BP83vIBLLySsoKimrqKqpa2hp6+jq6RsYGhmbmJqZSy0sraxtbO3sHRydnEMU4uR6yx7JJXveP7WrDycAAAAAAAH//wACeNpjYGRgYOABYhkgZgJCZgZNBkYGLQZtIJsFLMYAAAw3ALgAeNolizEKgDAQBCchRbC2sFER0YD6qVQiBCv/H9ezGI6Z5XBAw8CBK/m5iQQVauVbXLnOrMZv2oLdKFa8Pjuru2hJzGabmOSLzNMzvutpB3N42mNgZGBg4GKQYzBhYMxJLMlj4GBgAYow/P/PAJJhLM6sSoWKfWCAAwDAjgbRAAB42mNgYGBkAIIbCZo5IPrmUn0hGA0AO8EFTQAA",
+      "found_in": [
+        "css/style.css"
+      ],
+      "context": "CSS url(...)",
+      "selector_hint": "",
+      "mime": "application/font-woff",
+      "size_bytes": 1632,
+      "drive_url": "https://drive.google.com/file/d/1he5f1yUkEUYNNwAZPJFlyiSQD7JFLMr0/view?usp=drivesdk",
+      "status": "berhasil-upload",
+      "error": null,
+      "local_path": "assets-extracted/swiper-icons.woff"
+    },
+    {
+      "id": "asset-0009",
+      "type": "images",
+      "original_url": "https://prathamfolio.com/wp-content/uploads/2026/10/werf-scaled.png",
+      "found_in": [
+        "index.html (temuan, HTML belum tersimpan)"
+      ],
+      "context": "URL teramati pada pemeriksaan sumber; bukan hasil unduhan biner",
+      "selector_hint": "",
+      "mime": "image/png",
+      "size_bytes": 4978872,
+      "drive_url": null,
+      "status": "belum-diunduh",
+      "error": "Belum dicoba: pengunduhan biner langsung dari domain sumber terhalang kebijakan jaringan lingkungan."
+    },
+    {
+      "id": "asset-0010",
+      "type": "images",
+      "original_url": "https://prathamfolio.com/wp-content/uploads/2026/10/werf.png",
+      "found_in": [
+        "index.html (temuan, HTML belum tersimpan)"
+      ],
+      "context": "URL teramati pada pemeriksaan sumber; bukan hasil unduhan biner",
+      "selector_hint": "",
+      "mime": "image/png",
+      "size_bytes": null,
+      "drive_url": null,
+      "status": "belum-diunduh",
+      "error": "Belum dicoba: pengunduhan biner langsung dari domain sumber terhalang kebijakan jaringan lingkungan."
+    },
+    {
+      "id": "asset-0011",
+      "type": "images",
+      "original_url": "https://prathamfolio.com/wp-content/uploads/2026/09/2-1024x1024.png",
+      "found_in": [
+        "index.html: og:image (temuan)"
+      ],
+      "context": "URL teramati pada pemeriksaan sumber; bukan hasil unduhan biner",
+      "selector_hint": "",
+      "mime": "image/png",
+      "size_bytes": 951815,
+      "drive_url": null,
+      "status": "belum-diunduh",
+      "error": "Belum dicoba: pengunduhan biner langsung dari domain sumber terhalang kebijakan jaringan lingkungan."
+    },
+    {
+      "id": "asset-0012",
+      "type": "images",
+      "original_url": "https://prathamfolio.com/wp-content/uploads/2026/10/werf-819x1024.png",
+      "found_in": [
+        "JSON-LD: logo/person (temuan)"
+      ],
+      "context": "URL teramati pada pemeriksaan sumber; bukan hasil unduhan biner",
+      "selector_hint": "",
+      "mime": "image/png",
+      "size_bytes": 1124343,
+      "drive_url": null,
+      "status": "belum-diunduh",
+      "error": "Belum dicoba: pengunduhan biner langsung dari domain sumber terhalang kebijakan jaringan lingkungan."
+    },
+    {
+      "id": "asset-0013",
+      "type": "images",
+      "original_url": "https://prathamfolio.com/wp-content/uploads/2026/10/qwerg-scaled.png",
+      "found_in": [
+        "about-me.html (temuan, HTML belum tersimpan)"
+      ],
+      "context": "URL teramati pada pemeriksaan sumber; bukan hasil unduhan biner",
+      "selector_hint": "",
+      "mime": "image/png",
+      "size_bytes": 4207387,
+      "drive_url": null,
+      "status": "belum-diunduh",
+      "error": "Belum dicoba: pengunduhan biner langsung dari domain sumber terhalang kebijakan jaringan lingkungan."
+    },
+    {
+      "id": "asset-0014",
+      "type": "images",
+      "original_url": "https://prathamfolio.com/wp-content/uploads/2026/10/qwerg-819x1024.png",
+      "found_in": [
+        "about-me.html: og:image (temuan)"
+      ],
+      "context": "URL teramati pada pemeriksaan sumber; bukan hasil unduhan biner",
+      "selector_hint": "",
+      "mime": "image/png",
+      "size_bytes": 1021480,
+      "drive_url": null,
+      "status": "belum-diunduh",
+      "error": "Belum dicoba: pengunduhan biner langsung dari domain sumber terhalang kebijakan jaringan lingkungan."
+    },
+    {
+      "id": "asset-0015",
+      "type": "images",
+      "original_url": "https://prathamfolio.com/wp-content/uploads/2026/09/Untitled-design-32.png",
+      "found_in": [
+        "projects.html: JSON-LD primaryImage (temuan)"
+      ],
+      "context": "URL teramati pada pemeriksaan sumber; bukan hasil unduhan biner",
+      "selector_hint": "",
+      "mime": "image/png",
+      "size_bytes": 3981707,
+      "drive_url": null,
+      "status": "belum-diunduh",
+      "error": "Belum dicoba: pengunduhan biner langsung dari domain sumber terhalang kebijakan jaringan lingkungan."
+    },
+    {
+      "id": "asset-0016",
+      "type": "images",
+      "original_url": "https://prathamfolio.com/wp-content/uploads/2026/09/Untitled-design-32-1024x1024.png",
+      "found_in": [
+        "projects.html: og:image (temuan)"
+      ],
+      "context": "URL teramati pada pemeriksaan sumber; bukan hasil unduhan biner",
+      "selector_hint": "",
+      "mime": "image/png",
+      "size_bytes": 433154,
+      "drive_url": null,
+      "status": "belum-diunduh",
+      "error": "Belum dicoba: pengunduhan biner langsung dari domain sumber terhalang kebijakan jaringan lingkungan."
+    },
+    {
+      "id": "asset-0017",
+      "type": "images",
+      "original_url": "https://prathamfolio.com/wp-content/uploads/2026/09/cropped-PORTFOLIO-3-scaled-1-32x32.png",
+      "found_in": [
+        "site icon (temuan Media Library)"
+      ],
+      "context": "URL teramati pada pemeriksaan sumber; bukan hasil unduhan biner",
+      "selector_hint": "",
+      "mime": "image/png",
+      "size_bytes": 364,
+      "drive_url": null,
+      "status": "belum-diunduh",
+      "error": "Belum dicoba: pengunduhan biner langsung dari domain sumber terhalang kebijakan jaringan lingkungan."
+    },
+    {
+      "id": "asset-0018",
+      "type": "images",
+      "original_url": "https://prathamfolio.com/wp-content/uploads/2026/09/cropped-PORTFOLIO-3-scaled-1-192x192.png",
+      "found_in": [
+        "site icon (temuan Media Library)"
+      ],
+      "context": "URL teramati pada pemeriksaan sumber; bukan hasil unduhan biner",
+      "selector_hint": "",
+      "mime": "image/png",
+      "size_bytes": 2045,
+      "drive_url": null,
+      "status": "belum-diunduh",
+      "error": "Belum dicoba: pengunduhan biner langsung dari domain sumber terhalang kebijakan jaringan lingkungan."
+    },
+    {
+      "id": "asset-0019",
+      "type": "images",
+      "original_url": "https://prathamfolio.com/wp-content/uploads/2026/09/cropped-PORTFOLIO-3-scaled-1-180x180.png",
+      "found_in": [
+        "site icon (temuan Media Library)"
+      ],
+      "context": "URL teramati pada pemeriksaan sumber; bukan hasil unduhan biner",
+      "selector_hint": "",
+      "mime": "image/png",
+      "size_bytes": 1894,
+      "drive_url": null,
+      "status": "belum-diunduh",
+      "error": "Belum dicoba: pengunduhan biner langsung dari domain sumber terhalang kebijakan jaringan lingkungan."
+    },
+    {
+      "id": "asset-0020",
+      "type": "images",
+      "original_url": "https://prathamfolio.com/wp-content/uploads/2026/09/cropped-PORTFOLIO-3-scaled-1-270x270.png",
+      "found_in": [
+        "site icon (temuan Media Library)"
+      ],
+      "context": "URL teramati pada pemeriksaan sumber; bukan hasil unduhan biner",
+      "selector_hint": "",
+      "mime": "image/png",
+      "size_bytes": 3103,
+      "drive_url": null,
+      "status": "belum-diunduh",
+      "error": "Belum dicoba: pengunduhan biner langsung dari domain sumber terhalang kebijakan jaringan lingkungan."
+    }
+  ]
+}
